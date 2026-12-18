@@ -1,0 +1,108 @@
+:root {
+  --bg: #120805;
+  --panel: #1e110c;
+  --panel-2: #160c07;
+  --border: rgba(244, 233, 225, 0.14);
+  --border-2: rgba(244, 233, 225, 0.09);
+  --text: #f4e9e1;
+  --muted: #d8cabf;
+  --muter: #b3a196;
+  --accent: #f4b15e;
+  --accent-2: #ffd39a;
+  --shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+
+  --font-sans: var(--font-plex-sans), 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-plex-mono), 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Liquid Glass panel recipe (dark values from the theme) */
+  --glass-fill: rgba(16, 16, 22, 0.38);
+  --glass-stroke: rgba(255, 255, 255, 0.16);
+  --glass-blur: blur(22px) saturate(2.15) brightness(1.08);
+  --glass-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --glass-radius: 26px;
+  --glass-hover: rgba(255, 255, 255, 0.06);
+  --glass-pressed: rgba(255, 255, 255, 0.08);
+  --glass-ease: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100svh;
+  background: var(--bg);
+  position: relative;
+  isolation: isolate;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent-2);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.highlight {
+  color: var(--accent-2);
+}
+
+.shell {
+  position: relative;
+  z-index: 1;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 2.8vw, 40px);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.link {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(244, 177, 94, 0.4);
+  transition:
+    border-color 0.14s ease,
+    color 0.14s ease;
+  font-family: inherit;
+}
+
+.link:hover {
+  color: var(--accent-2);
+  border-bottom-color: rgba(255, 211, 154, 0.6);
+}
+
+.link__mono {
+  color: var(--text);
+}

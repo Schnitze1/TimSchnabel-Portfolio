@@ -1,0 +1,24 @@
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Mockup overlay: readable left column, fades at top and bottom of the viewport */
+.veil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, #120805 0, rgba(18, 8, 5, 0) 200px),
+    linear-gradient(180deg, rgba(18, 8, 5, 0.7) 0, rgba(18, 8, 5, 0) 170px),
+    linear-gradient(90deg, rgba(18, 8, 5, 0.8) 0, rgba(18, 8, 5, 0.55) 45%, rgba(18, 8, 5, 0.5) 100%);
+}

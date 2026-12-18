@@ -1,0 +1,33 @@
+.headRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #f4e9e1;
+}
+
+.row {
+  padding: 10px 0;
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: #f4e9e1;
+  text-decoration: none;
+}
+
+.title:hover {
+  color: #f4b15e;
+}

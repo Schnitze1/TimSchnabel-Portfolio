@@ -1,0 +1,68 @@
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: min(880px, 92svh);
+}
+
+/* Sits the rule + name at the same height as the mockup (~470/880) */
+.ruleBlock {
+  margin-top: auto;
+}
+
+.rule {
+  height: 1px;
+  background: rgba(244, 233, 225, 0.35);
+  margin-bottom: 20px;
+}
+
+.name {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(52px, 9.4vw, 136px);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  color: #f4e9e1;
+}
+
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  margin-top: clamp(2rem, 8vh, 4.5rem);
+  padding-bottom: 48px;
+}
+
+.description {
+  margin: 0;
+  max-width: 440px;
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.5;
+  color: #e3d6cc;
+}
+
+.email {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: #f4e9e1;
+  white-space: nowrap;
+}
+
+.email:hover {
+  color: #f4b15e;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 88svh;
+  }
+
+  .bottomRow {
+    padding-bottom: 32px;
+  }
+}

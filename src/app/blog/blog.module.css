@@ -1,0 +1,41 @@
+.main {
+  min-height: 100svh;
+  padding: clamp(7rem, 11vw, 10rem) clamp(1.25rem, 4vw, 2.5rem) 4rem;
+  background:
+    radial-gradient(circle at 85% 0%, rgba(244, 177, 94, 0.045), transparent 30rem),
+    var(--bg);
+}
+
+.archive {
+  width: min(100%, 960px);
+  margin: 0 auto;
+}
+
+.archiveHeader {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.archiveHeader h1 {
+  color: var(--text);
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.articleList {
+  margin-bottom: 2.5rem;
+}
+
+.homeLink {
+  display: inline-block;
+  margin: 0 0 2.5rem;
+  color: var(--muter);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.homeLink:hover {
+  color: var(--accent-2);
+}

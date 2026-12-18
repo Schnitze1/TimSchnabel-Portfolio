@@ -1,0 +1,107 @@
+.body {
+  color: #e8ddd4;
+  font-family: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  font-size: clamp(1.12rem, 1.4vw, 1.25rem);
+  line-height: 1.78;
+}
+
+.body p {
+  margin: 0 0 1.65rem;
+}
+
+.body h2 {
+  margin: 3.25rem 0 1.1rem;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.body h3 {
+  margin: 2.5rem 0 1rem;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.body a {
+  color: var(--accent-2);
+  text-decoration: underline;
+  text-decoration-color: rgba(244, 177, 94, 0.45);
+  text-underline-offset: 0.2em;
+}
+
+.body a:hover {
+  text-decoration-color: currentColor;
+}
+
+.body strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.body code {
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  background: rgba(244, 233, 225, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+}
+
+.body blockquote {
+  margin: 2.75rem 0;
+  padding: 0.35rem 0 0.35rem 1.5rem;
+  border-left: 2px solid var(--accent);
+  color: var(--accent-2);
+  font-size: 1.2em;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.body ul {
+  margin: 0 0 1.75rem;
+  padding-left: 1.4rem;
+  list-style: disc;
+}
+
+.body li {
+  margin-bottom: 0.6rem;
+  padding-left: 0.25rem;
+}
+
+.body li::marker {
+  color: var(--accent);
+}
+
+.figure {
+  margin: 2.5rem 0;
+}
+
+.figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.figure figcaption {
+  margin-top: 0.75rem;
+  color: var(--muter);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .body {
+    font-size: 1.08rem;
+    line-height: 1.72;
+  }
+
+  .body blockquote {
+    padding-left: 1rem;
+  }
+}

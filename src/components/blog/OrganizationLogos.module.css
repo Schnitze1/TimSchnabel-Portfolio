@@ -1,0 +1,42 @@
+.logos {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.logoLink {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  border-radius: 2px;
+}
+
+.logoLink:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
+}
+
+.logo {
+  display: block;
+  width: auto;
+  height: 2.75rem;
+  max-width: 10rem;
+  object-fit: contain;
+  transition: filter 160ms ease;
+}
+
+.logoLink:hover .logo {
+  filter: brightness(1.12);
+}
+
+@media (max-width: 640px) {
+  .logos {
+    gap: 0.4rem;
+  }
+
+  .logo {
+    height: 2.15rem;
+    max-width: 7rem;
+  }
+}

@@ -1,0 +1,80 @@
+.section {
+  padding: 120px 0 120px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 72px 40px;
+  align-items: stretch;
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Final row: fewer than three cards, centred */
+.endRow {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.endRow > * {
+  width: calc((100% - 80px) / 3);
+}
+
+@media (max-width: 1000px) {
+  .endRow > * {
+    width: calc((100% - 40px) / 2);
+  }
+}
+
+@media (max-width: 700px) {
+  .endRow {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .endRow > * {
+    width: 100%;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 72px;
+}
+
+.pageBtn {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  padding: 10px 20px;
+  border: 1px solid var(--glass-stroke);
+  border-radius: 6px;
+  color: #f4e9e1;
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.pageBtn:hover {
+  border-color: rgba(244, 177, 94, 0.5);
+  color: #f4b15e;
+}
+
+.pageBtnActive {
+  color: #f4b15e;
+  border-color: rgba(244, 177, 94, 0.45);
+}

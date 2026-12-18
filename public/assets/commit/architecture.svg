@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#1e110c"/>
+  <text x="48" y="58" fill="#f4e9e1" font-family="Arial, sans-serif" font-size="28" font-weight="600">Comet system architecture</text>
+  <text x="48" y="90" fill="#b3a196" font-family="Arial, sans-serif" font-size="16">Gemini-based agents served through vLLM on a cloud VPS network</text>
+  <g font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    <rect x="70" y="220" width="200" height="92" rx="8" fill="none" stroke="#f4b15e" stroke-width="2"/>
+    <text x="170" y="258" fill="#f4e9e1">Client / API</text>
+    <text x="170" y="286" fill="#b3a196" font-size="14">Roles + requests</text>
+    <rect x="380" y="220" width="200" height="92" rx="8" fill="none" stroke="#f4b15e" stroke-width="2"/>
+    <text x="480" y="258" fill="#f4e9e1">Coordinator</text>
+    <text x="480" y="286" fill="#b3a196" font-size="14">Context + routing</text>
+    <rect x="690" y="220" width="200" height="92" rx="8" fill="none" stroke="#f4b15e" stroke-width="2"/>
+    <text x="790" y="258" fill="#f4e9e1">vLLM serving</text>
+    <text x="790" y="286" fill="#b3a196" font-size="14">High-throughput inference</text>
+    <path d="M270 266 H380 M580 266 H690" stroke="#f4b15e" stroke-width="3" fill="none"/>
+    <rect x="230" y="390" width="500" height="82" rx="8" fill="none" stroke="#64b5f6" stroke-width="2"/>
+    <text x="480" y="428" fill="#f4e9e1">Knowledge base + incident analysis</text>
+    <text x="480" y="454" fill="#b3a196" font-size="14">Persistent context, logging, and audit trails</text>
+    <path d="M480 390 V312" stroke="#64b5f6" stroke-width="3" fill="none"/>
+  </g>
+</svg>

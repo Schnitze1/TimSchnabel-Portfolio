@@ -1,0 +1,26 @@
+# Public portfolio repository: include only deployable source and documentation.
+# Private CV drafts, transcripts, scratch tooling, backups, and build output stay local.
+/*
+
+!/.gitignore
+!/.github/
+!/AGENTS.md
+!/LICENSE
+!/README.md
+!/eslint.config.mjs
+!/next-env.d.ts
+!/next.config.ts
+!/package.json
+!/package-lock.json
+!/public/
+!/src/
+!/tsconfig.json
+
+# Dependencies and generated files inside allowed trees
+**/node_modules/
+**/.next/
+**/out/
+**/.DS_Store
+**/Thumbs.db
+**/*.log
+**/*.tsbuildinfo
