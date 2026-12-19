@@ -8,7 +8,7 @@ export const post = definePost({
   date: '2026-10-15',
   displayDate: '15 October 2026',
   event: 'Breakfast with MYOB and Beta Alpha Psi',
-  organization: 'Beta Alpha Psi',
+  organization: 'Monash BAP Chapter × MYOB',
   category: 'Career',
   image: '/assets/blog/breakfast-myob-beta-alpha-psi.webp',
   imageAlt: 'Breakfast networking event with MYOB and Beta Alpha Psi at Swinburne.',

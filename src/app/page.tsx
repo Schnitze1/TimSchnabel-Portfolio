@@ -1,7 +1,5 @@
 'use client';
 
-import { useState } from 'react';
-
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import VideoBackground from '@/components/VideoBackground';
@@ -16,75 +14,30 @@ const rawProjects: Project[] = [
   {
     id: 'zephyrus',
     title: 'Zephyrus',
-    titleLink: 'https://github.com/Schnitze1/PLE-Rust-Harness',
-    sourceType: 'source available',
+    titleLink: 'https://ple-bench.com',
+    sourceType: 'community / ecosystem',
     date: 'Oct 2026',
     mediaType: 'image',
-    mediaSrc: '/assets/zephyrus/37-populated-draft.png',
-    gallerySrc: [
-      '/assets/zephyrus/01-new-session-desktop.png',
-      '/assets/zephyrus/02-agent-preset-catalog.png',
-      '/assets/zephyrus/03-configured-session-inputs.png',
-      '/assets/zephyrus/04-second-mind-empty-workspace.png',
-      '/assets/zephyrus/05-second-mind-source-anchor.png',
-      '/assets/zephyrus/06-second-mind-empty-draft.png',
-      '/assets/zephyrus/07-harness-chat-graph-desktop.png',
-      '/assets/zephyrus/08-session-artifacts.png',
-      '/assets/zephyrus/09-live-protocol.png',
-      '/assets/zephyrus/10-runtime-settings.png',
-      '/assets/zephyrus/11-harness-chat-narrow.png',
-      '/assets/zephyrus/12-new-session-narrow.png',
-      '/assets/zephyrus/13-reasoning-active-desktop.png',
-      '/assets/zephyrus/14-reasoning-active-narrow.png',
-      '/assets/zephyrus/15-timeline-message-preview.png',
-      '/assets/zephyrus/16-tool-activity-desktop.png',
-      '/assets/zephyrus/17-tool-activity-narrow.png',
-      '/assets/zephyrus/18-field-instrument-overview.png',
-      '/assets/zephyrus/19-field-instrument-constraints.png',
-      '/assets/zephyrus/20-field-instrument-evidence.png',
-      '/assets/zephyrus/21-field-instrument-telemetry.png',
-      '/assets/zephyrus/22-field-instrument-model-self-test.png',
-      '/assets/zephyrus/23-field-instrument-mobile-overview.png',
-      '/assets/zephyrus/24-preset-menu.png',
-      '/assets/zephyrus/25-model-menu.png',
-      '/assets/zephyrus/26-reasoning-depth-menu.png',
-      '/assets/zephyrus/27-staged-session-local.png',
-      '/assets/zephyrus/28-finish-run-confirmation.png',
-      '/assets/zephyrus/29-terminal-run-summary.png',
-      '/assets/zephyrus/30-protocol-filtered-paused.png',
-      '/assets/zephyrus/31-second-mind-research-brief.png',
-      '/assets/zephyrus/32-second-mind-planning-waiting-runtime.png',
-      '/assets/zephyrus/33-add-source-dialog.png',
-      '/assets/zephyrus/34-populated-source-library.png',
-      '/assets/zephyrus/35-vision-notes.png',
-      '/assets/zephyrus/36-knowledge-graph-related-sources.png',
-      '/assets/zephyrus/37-populated-draft.png',
-      '/assets/zephyrus/38-multiple-documents.png',
-      '/assets/zephyrus/39-pending-edit-review.png',
-      '/assets/zephyrus/40-accepted-edit.png',
-      '/assets/zephyrus/41-rejected-edit.png',
-      '/assets/zephyrus/42-draft-comments.png',
-    ],
-    mediaFit: 'contain',
-    mediaLink: 'https://github.com/Schnitze1/PLE-Rust-Harness',
-    subtitle: 'Zephyrus desktop for autonomous engineering and research workflows',
+    mediaSrc: '/assets/zephyrus/thumbnail.svg',
+    mediaLink: 'https://ple-bench.com',
+    subtitle: 'Autonomous agent harness for PLE-Bench',
     description: (
       <>
-        A Rust harness and Electron desktop for Physical‑Engineering&apos;s Last Exam, combining planner/worker/preflight/audit execution with inspectable sessions, model and reasoning controls, interactive graphs, artifacts, protocol filters, and a Field Instrument dashboard. Second Mind adds local source libraries, verbatim evidence anchors, vision notes, a knowledge graph, multi‑document drafts, review edits, comments, and reload persistence. The 42‑frame gallery uses genuine offline scripted demonstrations—not live benchmark scores. The current Second Mind runtime connector remains bounded and is not presented as a completed panel deliberation.
+        Autonomous agent harness built for Physical‑Engineering&apos;s Last Exam (PLE‑Bench) — Google DeepMind&apos;s 85‑task benchmark of real‑world engineering work across structural, civil, electrical, and mechanical disciplines, where the deliverable is a project package, not a chat response. The Rust‑native harness connects an OpenAI‑compatible model to the PLE WebSocket protocol and runs a planner → worker → preflight → audit loop: planning an exact deliverable contract, working through project files and MCP applications, performing native engineering calculations across ZIP, XML, CSV, DXF, IFC, and OOXML formats, and re‑verifying artifacts with deterministic checks kept independent of model‑generated claims. A built‑in operations dashboard exposes the plan, live model activity, changed artifacts, and the deterministic completion gate.
       </>
     ),
-    technologies: ['Rust', 'Tokio', 'Electron', 'React', 'TypeScript', 'Vite', 'MCP', 'WebSocket', 'Docker'],
+    technologies: ['Rust', 'Tokio', 'Serde', 'Reqwest', 'SSE', 'MCP', 'WebSocket', 'Docker'],
     company: 'Google Deepmind',
     companyLogo: '/assets/logos/googledeepmind.svg',
     competitionLink: 'https://ple-bench.com',
     competitionLabel: 'View Competition',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/PLE-Rust-Harness', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://ple-bench.com', type: 'primary' }]
   },
   {
     id: 'trajdeleter',
     title: 'Trajdeleter',
     titleLink: 'https://github.com/Schnitze1/COS40005-P37-Capstone-Project',
-    sourceType: 'source available',
+    sourceType: 'closed source',
     date: 'Oct 2026',
     mediaType: 'image',
     mediaSrc: '/assets/trajdeleter/The-Kinova-Gen3-robot-b-and-the-assembly-scenario-.png',
@@ -104,13 +57,13 @@ const rawProjects: Project[] = [
   {
     id: 'awebo',
     title: 'Equinox',
-    titleLink: 'https://github.com/Schnitze1/jane-street',
-    sourceType: 'source available',
+    titleLink: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview',
+    sourceType: 'community / ecosystem',
     date: 'Aug 2026',
     mediaType: 'image',
     mediaSrc: '/assets/jane-street/thumbnail.svg',
     gallerySrc: ['/assets/awebo/04_hero_lmt.png', '/assets/awebo/figure2_portfolio_value.png', '/assets/awebo/figure1_trading_strategy.png', '/assets/awebo/gallery-1.png'],
-    mediaLink: 'https://github.com/Schnitze1/jane-street',
+    mediaLink: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview',
     subtitle: 'Real‑time market data forecasting',
     description: (
       <>
@@ -121,18 +74,18 @@ const rawProjects: Project[] = [
     company: 'Jane Street',
     competitionLink: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview',
     companyLogo: '/assets/logos/janestreet.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/jane-street', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview', type: 'primary' }]
   },
   {
     id: 'zebra',
     title: 'Zebra',
-    titleLink: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development',
-    sourceType: 'source available',
+    titleLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
+    sourceType: 'community / ecosystem',
     date: 'Aug 2026',
     mediaType: 'image',
     mediaSrc: '/assets/biohub/public-source-preview.png',
     gallerySrc: ['/assets/biohub/public-source-preview.png', '/assets/biohub/09-competition-eov.png', '/assets/biohub/01-viewer.png', '/assets/biohub/06-real-focal-planes.png'],
-    mediaLink: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development',
+    mediaLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     subtitle: 'Cell tracking during development',
     description: (
       <>
@@ -143,13 +96,13 @@ const rawProjects: Project[] = [
     company: 'Bio Hub',
     competitionLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     companyLogo: '/assets/biohub/logo_256.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview', type: 'primary' }]
   },
   {
     id: 'aiga',
     title: 'Aiga',
     titleLink: 'https://github.com/Schnitze1/-2026-Humanitarian-Innovation-Hackathon',
-    sourceType: 'source available',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/-2026-Humanitarian-Innovation-Hackathon',
     date: 'Jul 2026',
     mediaType: 'image',
@@ -171,7 +124,7 @@ const rawProjects: Project[] = [
     id: 'kestrel',
     title: 'Kestrel',
     titleLink: 'https://github.com/Schnitze1/RL_Trading_Strategies',
-    sourceType: 'source available',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/RL_Trading_Strategies',
     date: 'Jul 2026',
     mediaType: 'image',
@@ -193,7 +146,7 @@ const rawProjects: Project[] = [
     id: 'lip-sync',
     title: 'Osprey',
     titleLink: 'https://github.com/Schnitze1/COS30082_Facial_Recognition_with_Emotion_and_Liveness',
-    sourceType: 'source available',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/COS30082_Facial_Recognition_with_Emotion_and_Liveness',
     date: 'Jun 2026',
     mediaType: 'image',
@@ -215,7 +168,7 @@ const rawProjects: Project[] = [
     id: 'taxcut',
     title: 'TaxCut',
     titleLink: 'https://github.com/Schnitze1/Tax_Reconciliation_Program',
-    sourceType: 'source available',
+    sourceType: 'closed source',
     date: 'Jun 2026',
     mediaType: 'image',
     mediaSrc: '/assets/taxcut/10-overview-dashboard.png',
@@ -275,7 +228,7 @@ const rawProjects: Project[] = [
     id: 'poco',
     title: 'Poco',
     titleLink: 'https://github.com/Schnitze1/Poco',
-    sourceType: 'source available',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/Poco',
     date: 'Jun 2026',
     mediaType: 'image',
@@ -318,14 +271,14 @@ const rawProjects: Project[] = [
   {
     id: 'openhome',
     title: 'Merlin',
-    titleLink: 'https://github.com/Schnitze1/Agentic-System-Hardening',
-    sourceType: 'source available',
+    titleLink: 'https://github.com/Schnitze1/Just_use_a_VPS_bro',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/Just_use_a_VPS_bro',
     date: 'Jan 2026',
     mediaType: 'image',
     mediaSrc: '/assets/openhome/gallery-1.png?v=2',
     gallerySrc: ['/assets/openhome/gallery-1.png?v=2', '/assets/openhome/Chat.png', '/assets/openhome/Agents.png', '/assets/openhome/Scheduled jobs.png', '/assets/openhome/Slack.png'],
-    mediaLink: 'https://github.com/Schnitze1/Agentic-System-Hardening',
+    mediaLink: 'https://github.com/Schnitze1/Just_use_a_VPS_bro',
     subtitle: 'Self-hosted LLM serving on hardened Kubernetes',
     company: 'Open Source',
     description: (
@@ -334,19 +287,19 @@ const rawProjects: Project[] = [
       </>
     ),
     technologies: ['Kubernetes', 'Docker', 'vLLM', 'Tailscale', 'WireGuard', 'OpenSCAP', 'Lynis'],
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Agentic-System-Hardening', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Just_use_a_VPS_bro', type: 'primary' }]
   },
   {
     id: 'hcr',
     title: 'Kite',
-    titleLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
-    sourceType: 'source available',
-    sourceLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
+    titleLink: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B',
+    sourceType: 'open source',
+    sourceLink: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B',
     date: 'Nov 2025',
     mediaType: 'image',
     mediaSrc: '/assets/hcr/Batch.png',
     gallerySrc: ['/assets/hcr/Batch.png', '/assets/hcr/Models.png', '/assets/hcr/Recognise.png', '/assets/hcr/Benchmarks.png'],
-    mediaLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
+    mediaLink: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B',
     subtitle: 'Real‑time handwritten character recognition',
     description: (
       <>
@@ -356,13 +309,13 @@ const rawProjects: Project[] = [
     technologies: ['Python', 'TensorFlow', 'Keras', 'YOLOv8', 'RNN', 'CNN', 'MLP', 'FNN'],
     company: 'Swinburne University of Technology',
     companyLogo: '/assets/logos/Swinburne.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Handwritten-Character-Recognition', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B', type: 'primary' }]
   },
   {
     id: 'commit',
     title: 'Comet',
     titleLink: 'https://github.com/Schnitze1/COS30018-vLLM-Cybersecurity-Support-Agent-',
-    sourceType: 'source available',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/COS30018-vLLM-Cybersecurity-Support-Agent-',
     date: 'Oct 2025',
     mediaType: 'image',
@@ -383,7 +336,7 @@ const rawProjects: Project[] = [
     id: 'auris',
     title: 'Auris',
     titleLink: 'https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2',
-    sourceType: 'source available',
+    sourceType: 'open source',
     sourceLink: 'https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2',
     date: 'Oct 2025',
     mediaType: 'image',
@@ -437,19 +390,6 @@ function parseDate(date?: string): number {
 const projects = [...rawProjects].sort((a, b) => parseDate(b.date) - parseDate(a.date));
 
 export default function Home() {
-  const [copiedEmail, setCopiedEmail] = useState(false);
-
-  const handleCopyEmail = async () => {
-    const email = 'Timothy.Schnabel@hotmail.com';
-    try {
-      await navigator.clipboard.writeText(email);
-      setCopiedEmail(true);
-      setTimeout(() => setCopiedEmail(false), 2500);
-    } catch {
-      // Fallback: mailto still works via right-click
-    }
-  };
-
   return (
     <div style={{ display: 'contents' }}>
       <Header />
@@ -482,8 +422,7 @@ export default function Home() {
           <footer className="footer" id="contact" style={{
             marginTop: 'clamp(2.25rem, 5vw, 3.5rem)',
             paddingTop: '1.25rem',
-            borderTop: '1px solid var(--border-2)',
-            position: 'relative'
+            borderTop: '1px solid var(--border-2)'
           }}>
             <div className="footer__inner" style={{
               display: 'flex',
@@ -502,33 +441,9 @@ export default function Home() {
                 GitHub: <span className="link__mono"><strong>@Schnitze1</strong></span>
               </a>
               <span style={{ color: 'rgba(243, 246, 255, 0.35)' }}>&middot;</span>
-              <button
-                className="link"
-                onClick={handleCopyEmail}
-                title="Copy email to clipboard"
-              >
+              <a className="link" href="mailto:Timothy.Schnabel@hotmail.com">
                 Timothy.Schnabel@hotmail.com
-              </button>
-              {copiedEmail && (
-                <div style={{
-                  position: 'absolute',
-                  bottom: '100%',
-                  left: '50%',
-                  transform: 'translateX(-50%)',
-                  marginBottom: '0.75rem',
-                  padding: '0.5rem 1rem',
-                  background: 'rgba(18, 8, 5, 0.9)',
-                  color: '#f4e9e1',
-                  borderRadius: '4px',
-                  fontSize: '0.85rem',
-                  fontFamily: 'var(--font-mono)',
-                  whiteSpace: 'nowrap',
-                  zIndex: 50,
-                  border: '1px solid rgba(244, 233, 225, 0.12)'
-                }}>
-                  Timothy.Schnabel@hotmail.com saved to clipboard
-                </div>
-              )}
+              </a>
             </div>
             <div style={{
               display: 'flex',

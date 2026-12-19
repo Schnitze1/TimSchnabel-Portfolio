@@ -15,29 +15,14 @@ export const photoGalleries: Record<string, BlogImage[]> = {
   ],
   "tax-me-if-you-can": [
     {
-      "src": "/assets/blog/tax-me-if-you-can/01.webp",
-      "width": 1280,
-      "height": 1707
+      "src": "/assets/blog/tax-me-if-you-can/01-ashfords-logo.jpg",
+      "width": 800,
+      "height": 600
     },
     {
-      "src": "/assets/blog/tax-me-if-you-can/02.webp",
-      "width": 2048,
-      "height": 1153
-    },
-    {
-      "src": "/assets/blog/tax-me-if-you-can/03.webp",
-      "width": 2048,
-      "height": 1536
-    },
-    {
-      "src": "/assets/blog/tax-me-if-you-can/04.webp",
-      "width": 1317,
-      "height": 628
-    },
-    {
-      "src": "/assets/blog/tax-me-if-you-can/05.webp",
-      "width": 1012,
-      "height": 2200
+      "src": "/assets/blog/tax-me-if-you-can/02-bap-tax-me-if-you-can.jpg",
+      "width": 800,
+      "height": 600
     }
   ],
   "bcg-resume-cover-letter-workshop": [
@@ -498,6 +483,30 @@ export const photoGalleries: Record<string, BlogImage[]> = {
     },
     {
       "src": "/assets/blog/bmms-jepa-paper-club/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-free-energy-principle-seminar": [
+    {
+      "src": "/assets/blog/bmms-free-energy-principle-seminar/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-free-energy-principle-seminar/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "swinburne-cyber-security-careers": [
+    {
+      "src": "/assets/blog/swinburne-cyber-security-careers/01.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/swinburne-cyber-security-careers/02.jpg",
       "width": 800,
       "height": 600
     }

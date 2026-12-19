@@ -10,7 +10,7 @@ export const post = definePost({
   event: 'Swinburne Capstone Project Expo CapEx',
   organization: 'Swinburne University of Technology',
   category: 'Cybersecurity',
-  image: '/assets/blog/swinburne-capstone-expo-capex.webp',
+  image: 'https://timschnabel.tech/assets/blog/swinburne-capstone-expo-capex/Best%20Award%20Capex.png',
   imageAlt: 'CapEx poster showing Project TrajDeleter best cybersecurity project award.',
   imageCaption: 'CapEx event poster and award photo.',
   body: `Project TrajDeleter was awarded best cybersecurity project at the Swinburne Capstone Project Expo CapEx. The year-long capstone project, run on the Swinburne OzSTAR supercomputing cluster, centred on TrajDeleter trajectory unlearning for offline reinforcement learning.
