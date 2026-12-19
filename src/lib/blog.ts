@@ -4,7 +4,8 @@ import { post as alvarezMarsal } from '@/content/blog/alvarez-marsal-career-even
 import { post as bcgWorkshop } from '@/content/blog/bcg-resume-cover-letter-workshop';
 import { post as breakfastMyob } from '@/content/blog/breakfast-myob-beta-alpha-psi';
 import { post as brainsMindsMachines } from '@/content/blog/brains-minds-machines-swinburne';
-import { post as capexExpo } from '@/content/blog/swinburne-capstone-expo-capex';import { post as citiProgram } from '@/content/blog/citi-corporate-advisory-talent-program';
+import { post as capexExpo } from '@/content/blog/swinburne-capstone-expo-capex';
+import { post as citiProgram } from '@/content/blog/citi-corporate-advisory-talent-program';
 import { post as commbankThinkers } from '@/content/blog/commbank-future-thinkers';
 import { post as cynqNight } from '@/content/blog/cynq-industry-night';
 import { post as projectShowcase } from '@/content/blog/data-science-ai-project-showcase';

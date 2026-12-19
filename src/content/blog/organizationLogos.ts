@@ -222,4 +222,30 @@ export const organizationLogos: Record<string, OrganizationLogo[]> = {
       href: swinburneLinkedIn,
     },
   ],
+  'Monash BAP Chapter': [
+    {
+      src: '/assets/blog/logos/monash-bap-chapter.jpg',
+      name: 'Monash BAP Chapter',
+      href: linkedIn('company/betaalphapsi'),
+    },
+  ],
+  MYOB: [
+    {
+      src: '/assets/blog/logos/myob.jpg',
+      name: 'MYOB',
+      href: 'https://www.myob.com/',
+    },
+  ],
+  'Monash BAP Chapter × MYOB': [
+    {
+      src: '/assets/blog/logos/monash-bap-chapter.jpg',
+      name: 'Monash BAP Chapter',
+      href: linkedIn('company/betaalphapsi'),
+    },
+    {
+      src: '/assets/blog/logos/myob.jpg',
+      name: 'MYOB',
+      href: 'https://www.myob.com/',
+    },
+  ],
 };

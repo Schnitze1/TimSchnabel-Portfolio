@@ -31,7 +31,7 @@ const rawProjects: Project[] = [
     companyLogo: '/assets/logos/googledeepmind.svg',
     competitionLink: 'https://ple-bench.com',
     competitionLabel: 'View Competition',
-    links: [{ label: 'View Source on GitHub', href: 'https://ple-bench.com', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Zephyrus', type: 'primary' }]
   },
   {
     id: 'trajdeleter',
@@ -74,7 +74,7 @@ const rawProjects: Project[] = [
     company: 'Jane Street',
     competitionLink: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview',
     companyLogo: '/assets/logos/janestreet.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Equinox', type: 'primary' }]
   },
   {
     id: 'zebra',
@@ -96,7 +96,7 @@ const rawProjects: Project[] = [
     company: 'Bio Hub',
     competitionLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     companyLogo: '/assets/biohub/logo_256.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Zebra', type: 'primary' }]
   },
   {
     id: 'aiga',
