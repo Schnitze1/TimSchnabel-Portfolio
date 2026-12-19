@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225" fill="none">
-  <rect width="400" height="225" fill="#1e293b"/>
-  <text x="200" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#64748b">Zephyrus</text>
-  <text x="200" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">PLE-Bench Agent Harness</text>
-  <polygon points="200,50 350,175 200,175 50,175" fill="#f472b6"/>
-  <text x="200" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#f472b6">Google DeepMind</text>
-</svg>

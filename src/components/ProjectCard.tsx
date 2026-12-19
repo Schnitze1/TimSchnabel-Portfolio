@@ -7,7 +7,7 @@ export type Project = {
   id: string;
   title: string;
   titleLink?: string;
-  sourceType?: 'open source' | 'closed source' | 'community / ecosystem';
+  sourceType?: 'open source' | 'closed source' | 'community / ecosystem' | 'source available';
   sourceLink?: string;
   date?: string;
   mediaType: 'video' | 'image' | 'schematic' | 'frame';
