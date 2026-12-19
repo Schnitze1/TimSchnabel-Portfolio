@@ -345,5 +345,200 @@ export const photoGalleries: Record<string, BlogImage[]> = {
       "width": 448,
       "height": 594
     }
-  ]
+  ],
+  "melbcss-atlassian-december": [
+    {
+      "src": "/assets/blog/melbcss-atlassian-december/01.png",
+      "width": 1776,
+      "height": 1164
+    },
+    {
+      "src": "/assets/blog/melbcss-atlassian-december/02.png",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "melbcss-atlassian-august": [
+    {
+      "src": "/assets/blog/melbcss-atlassian-august/01.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "src": "/assets/blog/melbcss-atlassian-august/02.svg",
+      "width": 1200,
+      "height": 630
+    }
+  ],
+  "swinburne-linux-workshop": [
+    {
+      "src": "/assets/blog/swinburne-linux-workshop/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/swinburne-linux-workshop/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "monsec-cyber-recruitment-masterclass": [
+    {
+      "src": "/assets/blog/monsec-cyber-recruitment-masterclass/1.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/monsec-cyber-recruitment-masterclass/2.jpg",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-ethics-in-ai": [
+    {
+      "src": "/assets/blog/bmms-ethics-in-ai/01.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-ethics-in-ai/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "mac-maps-quant-playbook": [
+    {
+      "src": "/assets/blog/mac-maps-quant-playbook/01.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/mac-maps-quant-playbook/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-proprioception-active-inference": [
+    {
+      "src": "/assets/blog/bmms-proprioception-active-inference/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-proprioception-active-inference/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-imc-programming-contest": [
+    {
+      "src": "/assets/blog/bmms-imc-programming-contest/01.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-imc-programming-contest/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "citi-corporate-advisory-talent-program": [
+    {
+      "src": "/assets/blog/citi-corporate-advisory-talent-program/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/citi-corporate-advisory-talent-program/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-promise-theory-seminar": [
+    {
+      "src": "/assets/blog/bmms-promise-theory-seminar/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-promise-theory-seminar/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-reinforcement-learning-control-theory": [
+    {
+      "src": "/assets/blog/bmms-reinforcement-learning-control-theory/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-reinforcement-learning-control-theory/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "brains-minds-machines-swinburne": [
+    {
+      "src": "/assets/blog/brains-minds-machines-swinburne/01.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/brains-minds-machines-swinburne/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "bmms-jepa-paper-club": [
+    {
+      "src": "/assets/blog/bmms-jepa-paper-club/01.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/bmms-jepa-paper-club/02.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "breakfast-myob-beta-alpha-psi": [
+    {
+      "src": "/assets/blog/breakfast-myob-beta-alpha-psi/BAP Myob.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/breakfast-myob-beta-alpha-psi/BAP Myob 2.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/breakfast-myob-beta-alpha-psi/BAP Myob 3.jpg",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "swinburne-capstone-expo-capex": [
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/Capex Poster.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/CapEx Trajdeleter poster.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/Award Capex.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/Best Award Capex.png",
+      "width": 800,
+      "height": 600
+    }
+  ],
 };

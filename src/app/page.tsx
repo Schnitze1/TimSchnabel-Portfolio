@@ -1,5 +1,7 @@
 'use client';
 
+import { useState } from 'react';
+
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import VideoBackground from '@/components/VideoBackground';
@@ -13,7 +15,7 @@ import ProjectCard, { Project } from '@/components/ProjectCard';
 const rawProjects: Project[] = [
   {
     id: 'zephyrus',
-    title: 'PLE Rust Harness',
+    title: 'Zephyrus',
     titleLink: 'https://github.com/Schnitze1/PLE-Rust-Harness',
     sourceType: 'source available',
     date: 'Oct 2026',
@@ -80,7 +82,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'trajdeleter',
-    title: 'COS40005 Capstone Project',
+    title: 'Trajdeleter',
     titleLink: 'https://github.com/Schnitze1/COS40005-P37-Capstone-Project',
     sourceType: 'source available',
     date: 'Oct 2026',
@@ -101,7 +103,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'awebo',
-    title: 'Jane Street Real-Time Market Data Forecasting',
+    title: 'Equinox',
     titleLink: 'https://github.com/Schnitze1/jane-street',
     sourceType: 'source available',
     date: 'Aug 2026',
@@ -123,7 +125,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'zebra',
-    title: 'BioHub Cell Tracking During Development',
+    title: 'Zebra',
     titleLink: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development',
     sourceType: 'source available',
     date: 'Aug 2026',
@@ -145,7 +147,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'aiga',
-    title: '2026 Humanitarian Innovation Hackathon',
+    title: 'Aiga',
     titleLink: 'https://github.com/Schnitze1/-2026-Humanitarian-Innovation-Hackathon',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/-2026-Humanitarian-Innovation-Hackathon',
@@ -167,7 +169,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'kestrel',
-    title: 'RL Trading Strategies',
+    title: 'Kestrel',
     titleLink: 'https://github.com/Schnitze1/RL_Trading_Strategies',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/RL_Trading_Strategies',
@@ -189,7 +191,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'lip-sync',
-    title: 'Facial Recognition, Lip Reading & Liveness',
+    title: 'Osprey',
     titleLink: 'https://github.com/Schnitze1/COS30082_Facial_Recognition_with_Emotion_and_Liveness',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/COS30082_Facial_Recognition_with_Emotion_and_Liveness',
@@ -211,7 +213,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'taxcut',
-    title: 'Tax Reconciliation Program',
+    title: 'TaxCut',
     titleLink: 'https://github.com/Schnitze1/Tax_Reconciliation_Program',
     sourceType: 'source available',
     date: 'Jun 2026',
@@ -264,7 +266,7 @@ const rawProjects: Project[] = [
         A complete Rust/Dioxus walkthrough for a standalone Australian private company in the 2025–26 income year. The guided demo covers account creation, MFA and recovery codes, engagement scope checks, a customisable dashboard, CSV import and account mapping, evidence‑linked adjustments, a source‑aware assistant, taxable‑income and base‑rate‑entity calculations, snapshot comparison, human approval and CSV export. Synthetic records make the full workflow safe to explore; production integrations and tax treatment remain explicitly bounded.
       </>
     ),
-    technologies: ['Rust', 'Axum', 'Dioxus', 'SQLite', 'Rule Engines'],
+    technologies: ['Rust', 'Axum', 'Dioxus', 'SQLite', 'Rule Engines', 'Python', 'PyTorch', 'scikit-learn', 'Pandas'],
     company: 'PwC',
     companyLogo: '/assets/logos/pwc.png',
     links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Tax_Reconciliation_Program', type: 'primary' }]
@@ -293,7 +295,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'voicemail-triage',
-    title: 'Applied Project CL01 G07',
+    title: 'Lanner',
     titleLink: 'https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07',
     sourceType: 'open source',
     sourceLink: 'https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07',
@@ -315,7 +317,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'openhome',
-    title: 'Agentic System Hardening',
+    title: 'Merlin',
     titleLink: 'https://github.com/Schnitze1/Agentic-System-Hardening',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/Just_use_a_VPS_bro',
@@ -336,7 +338,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'hcr',
-    title: 'Handwritten Character Recognition',
+    title: 'Kite',
     titleLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
@@ -358,7 +360,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'commit',
-    title: 'vLLM Cybersecurity Support Agent',
+    title: 'Comet',
     titleLink: 'https://github.com/Schnitze1/COS30018-vLLM-Cybersecurity-Support-Agent-',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/COS30018-vLLM-Cybersecurity-Support-Agent-',
@@ -379,7 +381,7 @@ const rawProjects: Project[] = [
   },
   {
     id: 'auris',
-    title: 'Computing Technology Innovation Project 2',
+    title: 'Auris',
     titleLink: 'https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2',
     sourceType: 'source available',
     sourceLink: 'https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2',
@@ -435,6 +437,19 @@ function parseDate(date?: string): number {
 const projects = [...rawProjects].sort((a, b) => parseDate(b.date) - parseDate(a.date));
 
 export default function Home() {
+  const [copiedEmail, setCopiedEmail] = useState(false);
+
+  const handleCopyEmail = async () => {
+    const email = 'Timothy.Schnabel@hotmail.com';
+    try {
+      await navigator.clipboard.writeText(email);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2500);
+    } catch {
+      // Fallback: mailto still works via right-click
+    }
+  };
+
   return (
     <div style={{ display: 'contents' }}>
       <Header />
@@ -467,7 +482,8 @@ export default function Home() {
           <footer className="footer" id="contact" style={{
             marginTop: 'clamp(2.25rem, 5vw, 3.5rem)',
             paddingTop: '1.25rem',
-            borderTop: '1px solid var(--border-2)'
+            borderTop: '1px solid var(--border-2)',
+            position: 'relative'
           }}>
             <div className="footer__inner" style={{
               display: 'flex',
@@ -486,9 +502,33 @@ export default function Home() {
                 GitHub: <span className="link__mono"><strong>@Schnitze1</strong></span>
               </a>
               <span style={{ color: 'rgba(243, 246, 255, 0.35)' }}>&middot;</span>
-              <a className="link" href="mailto:Timothy.Schnabel@hotmail.com">
+              <button
+                className="link"
+                onClick={handleCopyEmail}
+                title="Copy email to clipboard"
+              >
                 Timothy.Schnabel@hotmail.com
-              </a>
+              </button>
+              {copiedEmail && (
+                <div style={{
+                  position: 'absolute',
+                  bottom: '100%',
+                  left: '50%',
+                  transform: 'translateX(-50%)',
+                  marginBottom: '0.75rem',
+                  padding: '0.5rem 1rem',
+                  background: 'rgba(18, 8, 5, 0.9)',
+                  color: '#f4e9e1',
+                  borderRadius: '4px',
+                  fontSize: '0.85rem',
+                  fontFamily: 'var(--font-mono)',
+                  whiteSpace: 'nowrap',
+                  zIndex: 50,
+                  border: '1px solid rgba(244, 233, 225, 0.12)'
+                }}>
+                  Timothy.Schnabel@hotmail.com saved to clipboard
+                </div>
+              )}
             </div>
             <div style={{
               display: 'flex',
