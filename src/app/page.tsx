@@ -102,7 +102,7 @@ const rawProjects: Project[] = [
     company: 'Bio Hub',
     competitionLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     companyLogo: '/assets/biohub/logo_256.png',
-    links: []
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development', type: 'primary' }]
   },
   {
     id: 'aiga',

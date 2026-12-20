@@ -48,7 +48,6 @@ export default function Header() {
           onKeyDown={handleKeyDown}
         >
           <ul>
-            <li><Link href="/" onClick={() => setIsOpen(false)}>Projects</Link></li>
             <li><Link href="/blog" onClick={() => setIsOpen(false)}>Blog</Link></li>
             <li><a href="/CS%20Student%20Resume.pdf" target="_blank" rel="external noreferrer">Resume</a></li>
             <li><a href="https://github.com/Schnitze1" target="_blank" rel="external noreferrer">GitHub</a></li>
