@@ -27,7 +27,7 @@ const archived = [
     date: '2026',
     company: 'Personal Project',
     subtitle: 'Next.js portfolio with video previews and interactive project showcases',
-    href: 'https://github.com/Schnitze1',
+    href: 'https://github.com/Schnitze1/TimSchnabel-Portfolio',
   },
   {
     title: 'DarkClient',
@@ -62,7 +62,7 @@ const archived = [
     date: 'May 2025',
     company: 'Swinburne University of Technology',
     subtitle: 'PHP job-posting web system (COS30020 system development)',
-    href: 'https://github.com/Schnitze1/COS30020-Assignment-2-System-Development-Project-1',
+    href: 'https://github.com/Schnitze1/COS30020_Assignment_2_System_development_project',
   },
   {
     title: 'BRITRE Vehicle Crime Data Analysis',
@@ -83,7 +83,7 @@ const archived = [
     date: 'Mar 2024',
     company: 'Swinburne University of Technology',
     subtitle: 'Unity webcam ball-tracking project',
-    href: 'https://github.com/Schnitze1',
+    href: 'https://github.com/Schnitze1/Ball_Tracking_Webcam_Project',
   },
   {
     title: 'Quest',

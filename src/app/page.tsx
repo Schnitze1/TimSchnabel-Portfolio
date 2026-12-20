@@ -14,7 +14,7 @@ const rawProjects: Project[] = [
   {
     id: 'zephyrus',
     title: 'Zephyrus',
-    titleLink: 'https://github.com/Schnitze1/PLE-Rust-Harness',
+    titleLink: 'https://github.com/Schnitze1/Autonomous-LLM-Agent-Harness-for-PLE-Bench',
     sourceType: 'community / ecosystem',
     date: 'Oct 2026',
     mediaType: 'image',
@@ -25,7 +25,7 @@ const rawProjects: Project[] = [
       '/assets/zephyrus/16-tool-activity-desktop.png',
       '/assets/zephyrus/36-knowledge-graph-related-sources.png',
     ],
-    mediaLink: 'https://github.com/Schnitze1/PLE-Rust-Harness',
+    mediaLink: 'https://github.com/Schnitze1/Autonomous-LLM-Agent-Harness-for-PLE-Bench',
     subtitle: 'Autonomous agent harness for PLE-Bench',
     description: (
       <>
@@ -37,7 +37,7 @@ const rawProjects: Project[] = [
     companyLogo: '/assets/logos/googledeepmind.svg',
     competitionLink: 'https://ple-bench.com',
     competitionLabel: 'View Competition',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/PLE-Rust-Harness', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Autonomous-LLM-Agent-Harness-for-PLE-Bench', type: 'primary' }]
   },
   {
     id: 'trajdeleter',
@@ -63,13 +63,13 @@ const rawProjects: Project[] = [
   {
     id: 'awebo',
     title: 'Equinox',
-    titleLink: 'https://github.com/Schnitze1/jane-street',
+    titleLink: 'https://github.com/Schnitze1/deep-learning-real-time-market-data-forecasting',
     sourceType: 'community / ecosystem',
     date: 'Aug 2026',
     mediaType: 'image',
     mediaSrc: '/assets/jane-street/thumbnail.svg',
     gallerySrc: ['/assets/awebo/04_hero_lmt.png', '/assets/awebo/figure2_portfolio_value.png', '/assets/awebo/figure1_trading_strategy.png', '/assets/awebo/gallery-1.png'],
-    mediaLink: 'https://github.com/Schnitze1/jane-street',
+    mediaLink: 'https://github.com/Schnitze1/deep-learning-real-time-market-data-forecasting',
     subtitle: 'Real‑time market data forecasting',
     description: (
       <>
@@ -80,18 +80,18 @@ const rawProjects: Project[] = [
     company: 'Jane Street',
     competitionLink: 'https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview',
     companyLogo: '/assets/logos/janestreet.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/jane-street', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/deep-learning-real-time-market-data-forecasting', type: 'primary' }]
   },
   {
     id: 'zebra',
     title: 'Zebra',
-    titleLink: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development',
+    titleLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     sourceType: 'community / ecosystem',
     date: 'Aug 2026',
     mediaType: 'image',
     mediaSrc: '/assets/biohub/public-source-preview.png',
     gallerySrc: ['/assets/biohub/public-source-preview.png', '/assets/biohub/09-competition-eov.png', '/assets/biohub/01-viewer.png', '/assets/biohub/06-real-focal-planes.png'],
-    mediaLink: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development',
+    mediaLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     subtitle: 'Cell tracking during development',
     description: (
       <>
@@ -102,7 +102,7 @@ const rawProjects: Project[] = [
     company: 'Bio Hub',
     competitionLink: 'https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/overview',
     companyLogo: '/assets/biohub/logo_256.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/biohub-cell-tracking-during-development', type: 'primary' }]
+    links: []
   },
   {
     id: 'aiga',
@@ -173,7 +173,7 @@ const rawProjects: Project[] = [
   {
     id: 'taxcut',
     title: 'TaxCut',
-    titleLink: 'https://github.com/Schnitze1/Tax_Reconciliation_Program',
+    titleLink: 'https://github.com/Schnitze1/Tax-Reconsiliation-Program',
     sourceType: 'closed source',
     date: 'Jun 2026',
     mediaType: 'image',
@@ -185,7 +185,7 @@ const rawProjects: Project[] = [
       '/assets/taxcut/26-taxable-income-bridge.png',
     ],
     mediaFit: 'fill',
-    mediaLink: 'https://github.com/Schnitze1/Tax_Reconciliation_Program',
+    mediaLink: 'https://github.com/Schnitze1/Tax-Reconsiliation-Program',
     subtitle: 'Guided Australian company tax reconciliation workpaper',
     description: (
       <>
@@ -195,7 +195,7 @@ const rawProjects: Project[] = [
     technologies: ['Rust', 'Axum', 'Dioxus', 'SQLite', 'Rule Engines', 'Python', 'PyTorch', 'scikit-learn', 'Pandas'],
     company: 'PwC',
     companyLogo: '/assets/logos/pwc.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Tax_Reconciliation_Program', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Tax-Reconsiliation-Program', type: 'primary' }]
   },
   {
     id: 'poco',
@@ -222,14 +222,14 @@ const rawProjects: Project[] = [
   {
     id: 'voicemail-triage',
     title: 'Lanner',
-    titleLink: 'https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07',
+    titleLink: 'https://github.com/Schnitze1/whisper-pytorch-voicemail-triage-for-clinics',
     sourceType: 'open source',
-    sourceLink: 'https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07',
+    sourceLink: 'https://github.com/Schnitze1/whisper-pytorch-voicemail-triage-for-clinics',
     date: 'May 2026',
     mediaType: 'image',
     mediaSrc: '/assets/voicemail-triage/Priority queue.png',
     gallerySrc: ['/assets/voicemail-triage/Priority queue.png', '/assets/voicemail-triage/Voicemail detail.png', '/assets/voicemail-triage/Performance report.png', '/assets/voicemail-triage/Training monitor.png'],
-    mediaLink: 'https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07',
+    mediaLink: 'https://github.com/Schnitze1/whisper-pytorch-voicemail-triage-for-clinics',
     subtitle: 'Whisper + PyTorch voicemail triage for clinics',
     description: (
       <>
@@ -239,19 +239,19 @@ const rawProjects: Project[] = [
     technologies: ['Python', 'Whisper', 'TensorFlow', 'Keras', 'Deep Learning', 'MLOps', 'DevOps', 'DVC'],
     company: 'Heidi Health',
     companyLogo: '/assets/logos/heidi.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/whisper-pytorch-voicemail-triage-for-clinics', type: 'primary' }]
   },
   {
     id: 'openhome',
     title: 'Merlin',
-    titleLink: 'https://github.com/Schnitze1/openclaw-prod-deploy',
+    titleLink: 'https://github.com/Schnitze1/Self-hosted-LLM-serving-on-Kubernetes',
     sourceType: 'open source',
-    sourceLink: 'https://github.com/Schnitze1/openclaw-prod-deploy',
+    sourceLink: 'https://github.com/Schnitze1/Self-hosted-LLM-serving-on-Kubernetes',
     date: 'Jan 2026',
     mediaType: 'image',
     mediaSrc: '/assets/openhome/gallery-1.png?v=2',
     gallerySrc: ['/assets/openhome/gallery-1.png?v=2', '/assets/openhome/Chat.png', '/assets/openhome/Agents.png', '/assets/openhome/Scheduled jobs.png', '/assets/openhome/Slack.png'],
-    mediaLink: 'https://github.com/Schnitze1/openclaw-prod-deploy',
+    mediaLink: 'https://github.com/Schnitze1/Self-hosted-LLM-serving-on-Kubernetes',
     subtitle: 'Self-hosted LLM serving on hardened Kubernetes',
     company: 'Open Source',
     description: (
@@ -260,19 +260,19 @@ const rawProjects: Project[] = [
       </>
     ),
     technologies: ['Kubernetes', 'Docker', 'vLLM', 'Tailscale', 'WireGuard', 'OpenSCAP', 'Lynis'],
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/openclaw-prod-deploy', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Self-hosted-LLM-serving-on-Kubernetes', type: 'primary' }]
   },
   {
     id: 'hcr',
     title: 'Kite',
-    titleLink: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B',
+    titleLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
     sourceType: 'open source',
-    sourceLink: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B',
+    sourceLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
     date: 'Nov 2025',
     mediaType: 'image',
     mediaSrc: '/assets/hcr/Batch.png',
     gallerySrc: ['/assets/hcr/Batch.png', '/assets/hcr/Models.png', '/assets/hcr/Recognise.png', '/assets/hcr/Benchmarks.png'],
-    mediaLink: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B',
+    mediaLink: 'https://github.com/Schnitze1/Handwritten-Character-Recognition',
     subtitle: 'Real‑time handwritten character recognition',
     description: (
       <>
@@ -282,7 +282,7 @@ const rawProjects: Project[] = [
     technologies: ['Python', 'TensorFlow', 'Keras', 'YOLOv8', 'RNN', 'CNN', 'MLP', 'FNN'],
     company: 'Swinburne University of Technology',
     companyLogo: '/assets/logos/Swinburne.png',
-    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B', type: 'primary' }]
+    links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Handwritten-Character-Recognition', type: 'primary' }]
   },
   {
     id: 'commit',

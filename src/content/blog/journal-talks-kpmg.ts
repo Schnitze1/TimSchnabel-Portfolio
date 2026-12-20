@@ -32,6 +32,6 @@ Thank you to Crystal for leading the discussion, and to KPMG for hosting a free 
   ],
   relatedProject: {
     label: 'Review TaxCut on GitHub',
-    href: 'https://github.com/Schnitze1/Tax_Reconciliation_Program',
+    href: 'https://github.com/Schnitze1/Tax-Reconsiliation-Program',
   },
 });
