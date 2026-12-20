@@ -36,7 +36,7 @@ export default function BlogCard({ post }: { post: BlogPost }) {
         <Image
           className={styles.image}
           src={post.image}
-          alt={`Cover image for ${post.event}`}
+          alt={post.imageAlt}
           width={320}
           height={214}
           style={{ objectFit: thumbnail.fit, objectPosition: thumbnail.position }}

@@ -10,7 +10,7 @@ export const post = definePost({
   event: 'Breakfast with MYOB and Beta Alpha Psi',
   organization: 'Monash BAP Chapter × MYOB',
   category: 'Career',
-  image: '/assets/blog/breakfast-myob-beta-alpha-psi.webp',
+  image: '/assets/blog/breakfast-myob-beta-alpha-psi/BAP Myob.jpg',
   imageAlt: 'Breakfast networking event with MYOB and Beta Alpha Psi at Swinburne.',
   imageCaption: 'Networking breakfast event photo.',
   body: `Breakfast with MYOB hosted by Beta Alpha Psi at Swinburne University of Technology brought together accounting and technology students with MYOB professionals for a morning of networking and career conversations.

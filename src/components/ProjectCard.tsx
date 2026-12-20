@@ -172,7 +172,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         {project.mediaType !== 'video' ? (
           <a
             className={styles.mediaLink}
-            href={galleryImages[galleryIndex]}
+            href={project.mediaLink ?? galleryImages[galleryIndex]}
             target="_blank"
             rel="noopener noreferrer"
           >

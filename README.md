@@ -6,7 +6,7 @@ The source for [TimSchnabel.tech](https://timschnabel.tech), a static Next.js po
 
 - Project cards sourced from the repositories they describe, with direct source, competition, and live-demo links where available.
 - Accessible previous/next and direct-index gallery controls, keyboard-operable archive disclosure, and reduced-motion support.
-- Real application walkthroughs, including a 37-frame Tax Reconciliation Program gallery covering sign-in, MFA, engagement scope, trial-balance mapping, evidence, adjustments, taxable-income calculations, approval, export, and audit history.
+- Real application walkthroughs, including a four-image Tax Reconciliation Program gallery. The full screenshot set remains in `public/assets/taxcut/`; selected TaxCut and Zephyrus screenshots are documented below.
 - Publication and technical-blog indexes backed by local content.
 - Responsive layouts and static generation suitable for GitHub Pages or another static host.
 
@@ -58,6 +58,25 @@ public/
 Project entries live in `src/app/page.tsx`. `mediaSrc` is the fallback image and `gallerySrc` is the ordered screenshot sequence. Keep frames in a project-specific folder under `public/assets/` and use descriptive filenames that identify the visible feature.
 
 Use `mediaFit: "contain"` for dense application screens that must not be cropped and `"cover"` for presentation artwork. Capture real running features rather than duplicating a dashboard or substituting conceptual artwork. Check both the image files and the gallery controls before publishing.
+
+## Featured screenshots
+
+The TaxCut project card uses four screenshots. All TaxCut screenshots remain in the repository; these selected views and four Zephyrus views are also shown here.
+
+### Zephyrus
+
+![Zephyrus new session](public/assets/zephyrus/01-new-session-desktop.png)
+![Zephyrus harness chat graph](public/assets/zephyrus/07-harness-chat-graph-desktop.png)
+![Zephyrus tool activity](public/assets/zephyrus/16-tool-activity-desktop.png)
+![Zephyrus knowledge graph](public/assets/zephyrus/36-knowledge-graph-related-sources.png)
+
+### TaxCut
+
+![TaxCut taxable income bridge](public/assets/taxcut/26-taxable-income-bridge.png)
+![TaxCut adjustment evidence](public/assets/taxcut/20-adjustments-evidence.png)
+![TaxCut trial balance mapping](public/assets/taxcut/14-trial-balance-mapping.png)
+![TaxCut overview dashboard](public/assets/taxcut/10-overview-dashboard.png)
+![TaxCut engagement scope](public/assets/taxcut/08-engagement-scope.png)
 
 ## GitHub Pages and custom domain
 

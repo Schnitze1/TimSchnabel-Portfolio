@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: post.title,
       description: post.description,
       publishedTime: post.date,
-      images: [{ url: post.image, width: 1536, height: 1024, alt: `Cover image for ${post.event}` }],
+      images: [{ url: post.image, width: 1536, height: 1024, alt: post.imageAlt }],
     },
   };
 }
@@ -64,7 +64,7 @@ export default async function ArticlePage({ params }: PageProps) {
       <figure className={styles.hero}>
         <Image
           src={post.image}
-          alt={`Cover image for ${post.event}`}
+          alt={post.imageAlt}
           width={cover?.width ?? 1536}
           height={cover?.height ?? 1024}
           priority
