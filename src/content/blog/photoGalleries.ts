@@ -15,14 +15,14 @@ export const photoGalleries: Record<string, BlogImage[]> = {
   ],
   "tax-me-if-you-can": [
     {
-      "src": "/assets/blog/tax-me-if-you-can/01-ashfords-logo.jpg",
-      "width": 800,
-      "height": 600
+      "src": "/assets/blog/tax-me-if-you-can/02-bap-tax-me-if-you-can.jpg",
+      "width": 2048,
+      "height": 1153
     },
     {
-      "src": "/assets/blog/tax-me-if-you-can/02-bap-tax-me-if-you-can.jpg",
-      "width": 800,
-      "height": 600
+      "src": "/assets/blog/tax-me-if-you-can/01-ashfords-logo.jpg",
+      "width": 200,
+      "height": 200
     }
   ],
   "bcg-resume-cover-letter-workshop": [
@@ -530,24 +530,24 @@ export const photoGalleries: Record<string, BlogImage[]> = {
   ],
   "swinburne-capstone-expo-capex": [
     {
-      "src": "/assets/blog/swinburne-capstone-expo-capex/Capex Poster.jpg",
-      "width": 800,
-      "height": 600
-    },
-    {
-      "src": "/assets/blog/swinburne-capstone-expo-capex/CapEx Trajdeleter poster.jpg",
-      "width": 800,
-      "height": 600
-    },
-    {
-      "src": "/assets/blog/swinburne-capstone-expo-capex/Award Capex.jpg",
-      "width": 800,
-      "height": 600
-    },
-    {
       "src": "/assets/blog/swinburne-capstone-expo-capex/Best Award Capex.png",
       "width": 800,
       "height": 600
+    },
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/Capex Poster.jpg",
+      "width": 1884,
+      "height": 4096
+    },
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/CapEx Trajdeleter poster.jpg",
+      "width": 1884,
+      "height": 4096
+    },
+    {
+      "src": "/assets/blog/swinburne-capstone-expo-capex/Award Capex.jpg",
+      "width": 480,
+      "height": 640
     }
   ],
 };

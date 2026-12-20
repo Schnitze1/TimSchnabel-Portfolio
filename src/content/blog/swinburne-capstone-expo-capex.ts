@@ -11,8 +11,8 @@ export const post = definePost({
   organization: 'Swinburne University of Technology',
   category: 'Cybersecurity',
   image: 'https://timschnabel.tech/assets/blog/swinburne-capstone-expo-capex/Best%20Award%20Capex.png',
-  imageAlt: 'CapEx poster showing Project TrajDeleter best cybersecurity project award.',
-  imageCaption: 'CapEx event poster and award photo.',
+  imageAlt: 'Project TrajDeleter team receiving the CapEx Best Cybersecurity Project award.',
+  imageCaption: 'The Project TrajDeleter team with its CapEx award.',
   body: `Project TrajDeleter was awarded best cybersecurity project at the Swinburne Capstone Project Expo CapEx. The year-long capstone project, run on the Swinburne OzSTAR supercomputing cluster, centred on TrajDeleter trajectory unlearning for offline reinforcement learning.
 
 The project evaluated BEAR, IQL, CQL, and TD3+BC on FrankaKitchen and ManiSkill2 benchmarks, studying BAFFLE backdoor poisoning alongside TrajDeleter's ability to remove compromised trajectories without full retraining. A showcase site built with Astro was deployed via GitHub Pages, with core research code running on OzSTAR HPC.

@@ -10,9 +10,9 @@ export const post = definePost({
   event: 'Beta Alpha Psi with Ashfords Tax Me If You Can',
   organization: 'Beta Alpha Psi × Ashfords',
   category: 'Career',
-  image: '/assets/blog/tax-me-if-you-can.webp',
-  imageAlt: 'Editorial illustration of a small advisory team reviewing client facts beside a tax checklist.',
-  imageCaption: 'Editorial illustration created for this reflection.',
+  image: '/assets/blog/tax-me-if-you-can/02-bap-tax-me-if-you-can.jpg',
+  imageAlt: 'Beta Alpha Psi participants taking part in Ashfords’ Tax Me If You Can event.',
+  imageCaption: 'Beta Alpha Psi’s Ashfords Tax Me If You Can event.',
   body: `A missing client detail can change a tax answer before the first calculation. That was the sharpest part of Beta Alpha Psi's Tax Me If You Can with Ashfords. In small groups, we worked through realistic cases. Our recommendations had to account for missing client information. Risks and compliance obligations were part of the same review.
 
 I want to write the assumption down before I write the answer. If a detail is missing, the question goes beside the decision it affects. This keeps a tidy story from becoming false certainty, and I don't think polished prose should ever get to hide an uncertainty.
