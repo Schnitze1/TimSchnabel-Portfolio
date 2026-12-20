@@ -76,7 +76,6 @@ The TaxCut project card uses four screenshots. All TaxCut screenshots remain in 
 ![TaxCut adjustment evidence](public/assets/taxcut/20-adjustments-evidence.png)
 ![TaxCut trial balance mapping](public/assets/taxcut/14-trial-balance-mapping.png)
 ![TaxCut overview dashboard](public/assets/taxcut/10-overview-dashboard.png)
-![TaxCut engagement scope](public/assets/taxcut/08-engagement-scope.png)
 
 ## GitHub Pages and custom domain
 

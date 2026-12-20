@@ -14,7 +14,7 @@ export type Project = {
   mediaSrc: string;
   mediaLink?: string;
   gallerySrc?: string[];
-  mediaFit?: 'cover' | 'contain';
+  mediaFit?: 'cover' | 'contain' | 'fill';
   subtitle: string;
   description: React.ReactNode;
   technologies: string[];

@@ -231,7 +231,7 @@ export const organizationLogos: Record<string, OrganizationLogo[]> = {
   ],
   MYOB: [
     {
-      src: '/assets/blog/logos/myob.jpg',
+      src: '/assets/blog/logos/myob.svg',
       name: 'MYOB',
       href: 'https://www.myob.com/',
     },
@@ -243,7 +243,7 @@ export const organizationLogos: Record<string, OrganizationLogo[]> = {
       href: linkedIn('company/betaalphapsi'),
     },
     {
-      src: '/assets/blog/logos/myob.jpg',
+      src: '/assets/blog/logos/myob.svg',
       name: 'MYOB',
       href: 'https://www.myob.com/',
     },
