@@ -32,7 +32,7 @@ const rawProjects: Project[] = [
         Autonomous agent harness built for Physical‑Engineering&apos;s Last Exam (PLE‑Bench) — Google DeepMind&apos;s 85‑task benchmark of real‑world engineering work across structural, civil, electrical, and mechanical disciplines, where the deliverable is a project package, not a chat response. The Rust‑native harness connects an OpenAI‑compatible model to the PLE WebSocket protocol and runs a planner → worker → preflight → audit loop: planning an exact deliverable contract, working through project files and MCP applications, performing native engineering calculations across ZIP, XML, CSV, DXF, IFC, and OOXML formats, and re‑verifying artifacts with deterministic checks kept independent of model‑generated claims. A built‑in operations dashboard exposes the plan, live model activity, changed artifacts, and the deterministic completion gate.
       </>
     ),
-    technologies: ['Rust', 'Tokio', 'Serde', 'Reqwest', 'SSE', 'MCP', 'WebSocket', 'Docker'],
+    technologies: ['Rust', 'Tokio', 'Serde', 'Reqwest', 'SSE', 'MCP', 'WebSocket', 'Docker', 'LangChain'],
     company: 'Google Deepmind',
     companyLogo: '/assets/logos/googledeepmind.svg',
     competitionLink: 'https://ple-bench.com',
@@ -192,7 +192,7 @@ const rawProjects: Project[] = [
         A complete Rust/Dioxus walkthrough for a standalone Australian private company in the 2025–26 income year. The guided demo covers account creation, MFA and recovery codes, engagement scope checks, a customisable dashboard, CSV import and account mapping, evidence‑linked adjustments, a source‑aware assistant, taxable‑income and base‑rate‑entity calculations, snapshot comparison, human approval and CSV export. Synthetic records make the full workflow safe to explore; production integrations and tax treatment remain explicitly bounded.
       </>
     ),
-    technologies: ['Rust', 'Axum', 'Dioxus', 'SQLite', 'Rule Engines', 'Python', 'PyTorch', 'scikit-learn', 'Pandas'],
+    technologies: ['Rust', 'Axum', 'Dioxus', 'SQLite', 'Rule Engines', 'Python', 'PyTorch', 'OAuth', 'RAG'],
     company: 'PwC',
     companyLogo: '/assets/logos/pwc.png',
     links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Tax-Reconsiliation-Program', type: 'primary' }]
@@ -214,7 +214,7 @@ const rawProjects: Project[] = [
         Reversible PII detection and tokenisation for safely sharing documents with LLMs. Detects personal information in text and uploaded PDFs/DOCXs, replaces it with readable tokens such as [Email_1] and [Name_1], and restores originals from session mappings. Users transfer text to and from their chosen AI service themselves; redacted output still needs review. Rust core API on AWS Lambda + API Gateway, TypeScript frontend, Python ML models, DynamoDB session mappings, S3 document storage. CI/CD via GitHub Actions across four environments.
       </>
     ),
-    technologies: ['Rust', 'AWS', 'AWS Lambda', 'DynamoDB', 'S3', 'DagsHub', 'Tokenisation', 'TypeScript'],
+    technologies: ['Rust', 'AWS', 'AWS Lambda', 'DynamoDB', 'S3', 'DagsHub', 'Tokenisation', 'TypeScript', 'KAP'],
     company: '',
     companyLogo: ['/assets/logos/deloitte.png', '/assets/logos/servicenow.png'],
     links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Poco', type: 'primary' }]
@@ -259,7 +259,7 @@ const rawProjects: Project[] = [
         Self-hosted LLM architecture for Kimi K3.1 serving from its own KV cache, deployed as a hardened OpenClaw agent in production Kubernetes. The Ubuntu 24.04 container runs non‑root with hardened SSH on port 2222 reachable solely over a private Tailscale WireGuard mesh — zero NodePorts, zero ingress, default‑denied at the CNI layer. Resource‑bounded to 1 vCPU, 4 GB RAM, and 20 GB storage with strict secret hygiene, and continuously verified against federal and international security benchmarks using Lynis and OpenSCAP compliance scanners.
       </>
     ),
-    technologies: ['Kubernetes', 'Docker', 'vLLM', 'Tailscale', 'WireGuard', 'OpenSCAP', 'Lynis'],
+    technologies: ['Kubernetes', 'Docker', 'vLLM', 'Tailscale', 'WireGuard', 'OpenSCAP', 'Lynis', 'MCP', 'LangChain'],
     links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Self-hosted-LLM-serving-on-Kubernetes', type: 'primary' }]
   },
   {

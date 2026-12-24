@@ -12,13 +12,6 @@ export default function Hero() {
           Timothy.Schnabel@hotmail.com
         </a>
       </div>
-
-      <div className={styles.bottomRow}>
-        <p className={styles.description}>
-          Computer science graduate specializing in AI and data science, building ML pipelines,
-          algorithmic trading systems and the distributed infrastructure behind them.
-        </p>
-      </div>
     </header>
   );
 }

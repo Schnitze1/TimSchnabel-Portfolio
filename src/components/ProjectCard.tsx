@@ -32,6 +32,7 @@ const TECH_INFO: Record<string, { color: string; kind: string }> = {
   TypeScript: { color: '#3178C6', kind: 'Language' },
   JavaScript: { color: '#F1E05A', kind: 'Language' },
   PyTorch: { color: '#EE4C2C', kind: 'Library' },
+  LangChain: { color: '#1C3C3C', kind: 'Framework' },
   TensorFlow: { color: '#FF8F00', kind: 'Library' },
   Keras: { color: '#E5484D', kind: 'Library' },
   'Scikit-learn': { color: '#F89939', kind: 'Library' },

@@ -74,12 +74,12 @@ const archived: ArchivedProject[] = [
     title: 'ROS 2 Rover',
     date: 'Aug 2025',
     company: 'Swinburne University of Technology',
-    subtitle: 'Rover controller nodes with an agent-first ROS 2 dev environment',
+    subtitle: 'ROS 2 development tooling for C++ and Python',
     href: 'https://github.com/p1tl0rd/antigravity-ros2-skills',
     technologies: [
       { name: 'ROS 2', color: '#a478ed' },
-      { name: 'Rover Control Nodes', color: '#edc678' },
-      { name: 'Agent-First Dev Environment', color: '#78ede8' },
+      { name: 'C++', color: '#edc678' },
+      { name: 'Python', color: '#78ede8' },
     ],
   },
   {
@@ -114,8 +114,8 @@ const archived: ArchivedProject[] = [
     href: 'https://github.com/Schnitze1/COS30020_Assignment_2_System_development_project',
     technologies: [
       { name: 'PHP', color: '#eced78' },
-      { name: 'Job Listings', color: '#78caed' },
-      { name: 'Application Processing', color: '#ed78a8' },
+      { name: 'MySQL', color: '#78caed' },
+      { name: 'PHP Sessions', color: '#ed78a8' },
     ],
   },
   {
