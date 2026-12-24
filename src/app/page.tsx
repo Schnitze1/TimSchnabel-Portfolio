@@ -279,7 +279,7 @@ const rawProjects: Project[] = [
         Web‑based handwritten character recognition trained across MNIST and the more complex EMNIST dataset. Users draw a digit on a canvas or upload an image, and pre‑trained CNN, FNN, and Sequential models classify it in real time. Benchmarks the supervised and deep learning models against each other on both datasets to surface where the extended character set degrades accuracy.
       </>
     ),
-    technologies: ['Python', 'TensorFlow', 'Keras', 'YOLOv8', 'RNN', 'CNN', 'MLP', 'FNN'],
+    technologies: ['Python', 'TensorFlow', 'Keras', 'YOLOv8', 'RNN', 'CNN', 'MLP', 'FNN', 'Flask'],
     company: 'Swinburne University of Technology',
     companyLogo: '/assets/logos/Swinburne.png',
     links: [{ label: 'View Source on GitHub', href: 'https://github.com/Schnitze1/Handwritten-Character-Recognition', type: 'primary' }]
