@@ -1,5 +1,14 @@
 .section {
-  padding: 120px 0 120px;
+  padding: 64px 0 120px;
+}
+
+.heading {
+  margin: 0 0 32px;
+  font-family: var(--font-sans);
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #f4e9e1;
 }
 
 .grid {

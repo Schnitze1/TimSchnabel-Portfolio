@@ -3,19 +3,11 @@
   z-index: 1;
   display: flex;
   flex-direction: column;
-  min-height: min(880px, 92svh);
+  min-height: 25svh;
 }
 
-/* Sits the rule + name at the same height as the mockup (~470/880) */
 .ruleBlock {
-  margin-top: auto;
-  margin-bottom: clamp(2rem, 8vh, 4.5rem);
-}
-
-.rule {
-  height: 1px;
-  background: rgba(244, 233, 225, 0.35);
-  margin-bottom: 20px;
+  padding-top: clamp(5rem, 10svh, 7rem);
 }
 
 .name {
@@ -37,10 +29,4 @@
 
 .email:hover {
   color: #f4b15e;
-}
-
-@media (max-width: 700px) {
-  .hero {
-    min-height: 88svh;
-  }
 }
